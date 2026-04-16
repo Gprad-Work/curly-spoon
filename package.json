@@ -1,0 +1,32 @@
+{
+  "name": "spec-driven-dev",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A gold-standard methodology and reference for Spec-Driven Development",
+  "keywords": [
+    "spec-driven-development",
+    "sdd",
+    "software-architecture",
+    "prd",
+    "rfc",
+    "methodology",
+    "ai-native",
+    "claude"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.1"
+  }
+}
