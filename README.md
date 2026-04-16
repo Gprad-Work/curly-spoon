@@ -74,6 +74,14 @@ Or just browse the [**templates/**](./templates) directory to copy what you need
 **The implementation blueprint.** Specific enough that a developer can implement without asking questions.
 → [Template](./templates/spec/TEMPLATE.md) · [Guide](./docs/spec-guide.md)
 
+## The Handoff Protocol
+
+SDD only works if the baton passes cleanly between you and Claude. At every phase boundary there's an explicit contract — what you provide, what Claude produces, what gate must pass, and what exact artifact carries forward.
+
+→ **[HANDOFF-PROTOCOL.md](./docs/HANDOFF-PROTOCOL.md)** defines every handoff, with ready-to-use prompt templates for each phase.
+
+If you only read one document in this repo, read that one.
+
 ## AI Model Assignment Matrix
 
 SDD is AI-native. Each task in the pipeline has an optimal model based on reasoning depth required:
@@ -107,12 +115,13 @@ spec-driven-dev/
 │   ├── rfc/TEMPLATE.md
 │   └── spec/TEMPLATE.md
 ├── docs/                   # Deep-dive guides
+│   ├── HANDOFF-PROTOCOL.md    # ⭐ The contract between you and Claude
+│   ├── DELIVERY-PHASES.md     # 14-week gated timeline
+│   ├── MODEL-MATRIX.md        # Opus / Sonnet / Haiku assignments
 │   ├── prd-guide.md
 │   ├── erd-guide.md
 │   ├── rfc-guide.md
-│   ├── spec-guide.md
-│   ├── MODEL-MATRIX.md
-│   └── DELIVERY-PHASES.md
+│   └── spec-guide.md
 ├── examples/               # Fully worked example: Project Drop
 └── .github/                # Issue templates, PR template, workflows
 ```

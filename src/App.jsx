@@ -1,5 +1,6 @@
 import { useState } from "react";
 import OverviewSection from "./sections/Overview.jsx";
+import HandoffSection from "./sections/Handoff.jsx";
 import PRDSection from "./sections/PRD.jsx";
 import ERDSection from "./sections/ERD.jsx";
 import RFCSection from "./sections/RFC.jsx";
@@ -10,6 +11,7 @@ import PhasesSection from "./sections/Phases.jsx";
 
 const SECTIONS = [
   { id: "overview", title: "Project Overview", icon: "◉", Component: OverviewSection },
+  { id: "handoff", title: "Handoff Protocol", icon: "⇄", Component: HandoffSection },
   { id: "prd", title: "PRD — Product Requirements", icon: "◈", Component: PRDSection },
   { id: "erd", title: "ERD — Entity Relationship Design", icon: "◇", Component: ERDSection },
   { id: "rfc", title: "RFC — Architecture & Decisions", icon: "△", Component: RFCSection },

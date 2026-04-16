@@ -12,6 +12,8 @@ A typical SDD project runs in 6 phases across 14 weeks. Each phase has:
 
 The gate matters. Skipping a gate to "save time" in phase N creates 3-10x more work in phase N+1 or later.
 
+> **📋 Looking for the handoff details?** This document describes *what* each phase does. For *how the baton passes between you and Claude* — the specific artifacts that transfer, the prompt templates for each phase, and the review rounds — see [**HANDOFF-PROTOCOL.md**](./HANDOFF-PROTOCOL.md). The handoff protocol is what makes SDD actually work in practice.
+
 ---
 
 ## Phase 0 — Discovery (Week 1)
